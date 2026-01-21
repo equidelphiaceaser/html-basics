@@ -1,0 +1,21 @@
+body{
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;}
+    h3{
+        color: blue;
+        font-family: fantasy;
+        text-decoration: underline;
+        text-align: center;
+    }
+    table{
+        width: 50% ;
+        margin: 20px;
+    th{
+        border: style 1px dotted rgb(rgb(107, 33, 33), rgb(42, 99, 42), rgb(44, 44, 92));
+        background-color: firebrick;
+    }
+    td{
+        border: 1px solid rgb(201, 187, 0);
+        text-decoration-color: blue;
+    }
+}
